@@ -1,0 +1,7 @@
+# Python >= 3.12. Versions used for the paper (Python 3.14.1):
+numpy>=2.0        # 2.3.3
+scipy>=1.13       # 1.16.3
+astropy>=6.0      # 7.2.0
+polars>=1.0       # 2.2.0
+matplotlib>=3.8   # 3.10.7
+requests>=2.31    # 2.32.5

@@ -1,0 +1,27 @@
+(b) calibration-vector ratios (exposure / plate mean, common grid): smooth range and line-scale residual at Balmer lines:
+  39395 b1 He06: smooth ratio range 0.0%  line-scale residual at Balmer: +0.00%, +0.00%, +0.00%
+  39396 b1 He06: smooth ratio range 0.0%  line-scale residual at Balmer: +0.00%, +0.00%, +0.00%
+  39397 b1 He06: smooth ratio range 0.0%  line-scale residual at Balmer: +0.00%, +0.00%, +0.00%
+  39395 r1 He06: smooth ratio range 1.5%  line-scale residual at Balmer: +0.11%
+  39396 r1 He06: smooth ratio range 1.6%  line-scale residual at Balmer: +0.08%
+  39397 r1 He06: smooth ratio range 3.0%  line-scale residual at Balmer: -0.40%
+  128732 b1 H11: smooth ratio range 2.2%  line-scale residual at Balmer: -0.01%, -0.03%, -0.01%
+  128733 b1 H11: smooth ratio range 2.7%  line-scale residual at Balmer: -0.01%, -0.05%, +0.04%
+  128734 b1 H11: smooth ratio range 2.2%  line-scale residual at Balmer: -0.03%, -0.00%, +0.04%
+  128791 b1 He11: smooth ratio range 3.9%  line-scale residual at Balmer: +0.01%, +0.02%, -0.04%
+  128792 b1 He11: smooth ratio range 2.5%  line-scale residual at Balmer: +0.00%, +0.04%, +0.02%
+  128732 r1 H11: smooth ratio range 1.8%  line-scale residual at Balmer: +0.12%
+  128733 r1 H11: smooth ratio range 4.0%  line-scale residual at Balmer: -0.16%
+  128734 r1 H11: smooth ratio range 5.3%  line-scale residual at Balmer: -0.41%
+  128791 r1 He11: smooth ratio range 5.7%  line-scale residual at Balmer: +0.13%
+  128792 r1 He11: smooth ratio range 5.3%  line-scale residual at Balmer: +0.22%
+(c) sky diagnostics per exposure:
+  39395 He06: sky/obj @Hb=0.30 @Ha=0.95 @HeI4471=0.28 | sky EW(Hb)=-3.33 EW(Hg)=+14.02 A | 5577 resid=-0.052 6300 resid=-0.044 (frac of sky line)
+  39396 He06: sky/obj @Hb=0.31 @Ha=0.91 @HeI4471=0.25 | sky EW(Hb)=+2.52 EW(Hg)=+15.18 A | 5577 resid=-0.028 6300 resid=-0.036 (frac of sky line)
+  39397 He06: sky/obj @Hb=0.31 @Ha=0.99 @HeI4471=0.32 | sky EW(Hb)=+2.89 EW(Hg)=+11.48 A | 5577 resid=-0.034 6300 resid=-0.027 (frac of sky line)
+  128732 H11: sky/obj @Hb=0.22 @Ha=0.57 @HeI4471=0.17 | sky EW(Hb)=-1.17 EW(Hg)=-8.69 A | 5577 resid=+0.038 6300 resid=-0.022 (frac of sky line)
+  128733 H11: sky/obj @Hb=0.31 @Ha=0.86 @HeI4471=0.25 | sky EW(Hb)=-0.13 EW(Hg)=-9.57 A | 5577 resid=-0.013 6300 resid=-0.011 (frac of sky line)
+  128734 H11: sky/obj @Hb=0.24 @Ha=0.65 @HeI4471=0.18 | sky EW(Hb)=-0.05 EW(Hg)=-9.73 A | 5577 resid=-0.006 6300 resid=-0.012 (frac of sky line)
+  128791 He11: sky/obj @Hb=0.29 @Ha=0.88 @HeI4471=0.30 | sky EW(Hb)=-0.59 EW(Hg)=-9.38 A | 5577 resid=-0.017 6300 resid=-0.025 (frac of sky line)
+  128792 He11: sky/obj @Hb=0.20 @Ha=0.63 @HeI4471=0.21 | sky EW(Hb)=-0.50 EW(Hg)=-8.13 A | 5577 resid=+0.009 6300 resid=+0.034 (frac of sky line)
+(d) Zeeman on He I (He-state, joint) B[MG]:dchi2 -> ['0:0.0', '0.1:2.7', '0.2:10.7', '0.3:22.1', '0.5:59.5', '0.75:129.7', '1.0:196.6', '1.5:299.6', '2.0:347.5']

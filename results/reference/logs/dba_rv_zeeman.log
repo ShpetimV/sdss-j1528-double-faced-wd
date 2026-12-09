@@ -1,0 +1,22 @@
+DBA homogeneous: best common Teff=35000 logg=7.7 total chi2=24796.2  (composite best total 23175.0)  12s
+ per exposure: state, best logy(DBA), chi2_DBA - chi2_composite:
+   39395 He06: logH/He=-5.00  dchi2=+3.7
+   39396 He06: logH/He=-8.00  dchi2=+2.0
+   39397 He06: logH/He=-2.00  dchi2=+13.4
+   128732 H11: logH/He=-2.00  dchi2=+397.4
+   128733 H11: logH/He=-2.00  dchi2=+448.5
+   128734 H11: logH/He=-2.00  dchi2=+732.4
+   128791 He11: logH/He=-8.00  dchi2=+6.1
+   128792 He11: logH/He=-8.00  dchi2=+17.8
+  RV 39395 He06: v_H= -222.1±554.3  v_He=   58.1± 38.9  (f=0.06)
+  RV 39396 He06: v_H=  219.6±  nan  v_He=  164.7± 46.2  (f=0.05)
+  RV 39397 He06: v_H= -117.9±158.1  v_He=  105.4± 37.6  (f=0.18)
+  RV 128732 H11: v_H=   34.6± 59.1  v_He=   51.8± 38.7  (f=0.43)
+  RV 128733 H11: v_H=   31.8± 76.5  v_He=   49.2± 43.8  (f=0.51)
+  RV 128734 H11: v_H=  -51.9± 40.8  v_He=  133.0± 45.8  (f=0.57)
+  RV 128791 He11: v_H= -233.3±974.8  v_He=   87.5± 26.5  (f=-0.01)
+  RV 128792 He11: v_H=   35.9±  nan  v_He=   70.1± 17.5  (f=-0.02)
+  (8s)
+  injection RV bias/scatter (km/s): {39395: (np.float64(-2.9), np.float64(36.6)), 39396: (np.float64(13.6), np.float64(37.8)), 39397: (np.float64(-8.7), np.float64(36.9)), 128732: (np.float64(-0.3), np.float64(19.0)), 128733: (np.float64(8.2), np.float64(34.1)), 128734: (np.float64(11.3), np.float64(25.7)), 128791: (np.float64(8.0), np.float64(26.6)), 128792: (np.float64(-7.4), np.float64(13.8))}
+  Zeeman (H-state, joint): B[MG] vs dchi2/s2: ['0:0.1', '0.05:0.1', '0.1:0.0', '0.15:0.1', '0.2:0.4', '0.3:1.6', '0.4:3.7', '0.5:6.6', '0.75:13.6', '1.0:23.3', '1.5:51.9', '2.0:92.4']
+  best B= 0.1 ; 3-sigma upper limit (dchi2>9) B < 0.75

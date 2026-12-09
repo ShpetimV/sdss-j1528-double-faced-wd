@@ -1,0 +1,14 @@
+O-C vs ZTF-only ephemeris (MJD, cycles, err):  [[59567.5312, 0.0, 0.003], [57421.6747, 0.0125, 0.0084], [56083.5533, 0.007, 0.0123]]  Gaia n= 46
+FINAL ephemeris: HJD(g max) = 2459500.55775 +- 0.00073 d ; f = 3.9292976 +- 0.0000022 c/d ; P = 6.107962 h = 0.25449841 d +- 0.013 s ; chi2=1.14 (dof 2)
+  2027-03-15: phase error = 0.0053 cycles = 1.9 min
+  2027-05-15: phase error = 0.0054 cycles = 2.0 min
+  2027-07-15: phase error = 0.0055 cycles = 2.0 min
+  g maxima after 2027-05-15 0h UT (HJD): [np.float64(2461540.617), np.float64(2461540.8715), np.float64(2461541.126), np.float64(2461541.3805)]
+  SDSS 39395 He06: phase from g max = 0.670 +- 0.013; f_H = 0.06+-0.03
+  SDSS 39396 He06: phase from g max = 0.718 +- 0.013; f_H = 0.05+-0.03
+  SDSS 39397 He06: phase from g max = 0.771 +- 0.013; f_H = 0.18+-0.03
+  SDSS 128732 H11: phase from g max = 0.863 +- 0.009; f_H = 0.43+-0.02
+  SDSS 128733 H11: phase from g max = 0.908 +- 0.009; f_H = 0.51+-0.02
+  SDSS 128734 H11: phase from g max = 0.953 +- 0.009; f_H = 0.57+-0.02
+  SDSS 128791 He11: phase from g max = 0.573 +- 0.009; f_H = -0.01+-0.02
+  SDSS 128792 He11: phase from g max = 0.617 +- 0.009; f_H = -0.02+-0.02

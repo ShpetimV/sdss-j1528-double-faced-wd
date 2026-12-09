@@ -1,0 +1,20 @@
+O-C vs ZTF-only ephemeris (MJD, cycles, err):  [[59567.5312, 0.0, 0.003], [56976.3798, 0.004, 0.0347], [56083.5533, 0.007, 0.012]]
+FINAL ephemeris: HJD(g max) = 2459500.55759 +- 0.00075 d (65 s) ; f = 3.9292964 +- 0.0000025 c/d ; P = 6.107964 h = 0.25449849 d +- 0.014 s ; chi2 of 3 O-C points + prior = 0.16
+  2027-03-15: cycle E=7776, phase error = 0.0058 cycles = 2.1 min
+  2027-05-15: cycle E=8016, phase error = 0.0059 cycles = 2.2 min
+  2027-07-15: cycle E=8255, phase error = 0.0060 cycles = 2.2 min
+  2028-05-15: cycle E=9454, phase error = 0.0067 cycles = 2.5 min
+  predicted g-maxima (HJD-2400000.5) after 2027-05-15 : [np.float64(61540.1175), np.float64(61540.372), np.float64(61540.6265), np.float64(61540.881), np.float64(61541.1355)]
+  La Palma: hours/night with target airmass<2 in astronomical darkness: 02:4.0h, 03:5.4h, 04:6.8h, 05:7.4h, 06:5.8h, 07:3.8h, 08:2.2h
+  Kitt Peak/MMT: hours/night with target airmass<2 in astronomical darkness: 02:4.0h, 03:5.3h, 04:6.7h, 05:7.1h, 06:5.6h, 07:3.7h, 08:2.2h
+  Maunakea: hours/night with target airmass<2 in astronomical darkness: 02:3.8h, 03:5.2h, 04:6.9h, 05:8.2h, 06:6.1h, 07:4.2h, 08:2.3h
+  Paranal: hours/night with target airmass<2 in astronomical darkness: 02:1.3h, 03:3.5h, 04:5.2h, 05:5.2h, 06:5.2h, 07:3.8h, 08:1.6h
+  NOT 2.56m ALFOSC (gr#18/#7, R~1000): t(S/N=20 per A @4500)=1890 s ; S/N per A in 900 s = 13.2; phase smearing of 900 s = 0.041 cycles
+  APO 3.5m KOSMOS (R~2000): t(S/N=20 per A @4500)=1020 s ; S/N per A in 900 s = 18.8; phase smearing of 900 s = 0.041 cycles
+  WHT 4.2m ISIS R600B (R~2500-4000): t(S/N=20 per A @4500)=720 s ; S/N per A in 900 s = 22.9; phase smearing of 900 s = 0.041 cycles
+  SOAR 4.1m Goodman 930 (R~3000): t(S/N=20 per A @4500)=690 s ; S/N per A in 900 s = 23.2; phase smearing of 900 s = 0.041 cycles
+  MMT 6.5m Blue Channel 500 (R~2500): t(S/N=20 per A @4500)=300 s ; S/N per A in 900 s = 37.5; phase smearing of 900 s = 0.041 cycles
+  Gemini-N 8.1m GMOS B480 (R~1500-3000): t(S/N=20 per A @4500)=150 s ; S/N per A in 900 s = 51.6; phase smearing of 900 s = 0.041 cycles
+  GTC 10.4m OSIRIS+ R2000B: t(S/N=20 per A @4500)=120 s ; S/N per A in 900 s = 60.5; phase smearing of 900 s = 0.041 cycles
+  Keck 10m LRIS-B 600/4000 (R~1800): t(S/N=20 per A @4500)=90 s ; S/N per A in 900 s = 79.7; phase smearing of 900 s = 0.041 cycles
+  HET 10m LRS2-B (R~1900, eff. aperture 9.2m): t(S/N=20 per A @4500)=180 s ; S/N per A in 900 s = 47.8; phase smearing of 900 s = 0.041 cycles

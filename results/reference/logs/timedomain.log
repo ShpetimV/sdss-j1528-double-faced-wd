@@ -1,0 +1,30 @@
+ZTF N=1806 (g 642, r 946, i 218), MJD 58203-60923; f=3.9292954 +- 0.0000036 c/d (curv., red.chi2=1.35); P=6.107965 h
+  bootstrap f err = 0.0000037 c/d  -> P err = 0.020 s
+  alias f+1/yr: f=3.93203  dchi2=3965.6
+  alias f-1/yr: f=3.92656  dchi2=3926.9
+  alias f+1/sid.d: f=4.93200  dchi2=1750.7
+  alias f-1/sid.d: f=2.92660  dchi2=1570.9
+  alias f/2 (2-harm): f=1.96465  dchi2=352.9
+  band zg: harm1 semi-amp=0.1078 mag, harm2=0.0332, phase1=-1.698 rad
+  band zr: harm1 semi-amp=0.0895 mag, harm2=0.0216, phase1=-1.748 rad
+  band zi: harm1 semi-amp=0.0563 mag, harm2=0.0346, phase1=-1.695 rad
+  r/g amp ratio=0.830, i/g=0.522; phase diff r-g=-0.051 rad, i-g=+0.002 rad
+  epoch of g maximum: HJD 2459500.55752; frac brighter than mean=0.41; brighter than -0.5 semi-amp=0.30; g peak-to-peak=0.221
+  residual LS zg: max power 0.0425 at f=0.96884 c/d (P=24.772 h), FAP=5.12e-03
+  residual LS zr: max power 0.0247 at f=18.47489 c/d (P=1.299 h), FAP=5.21e-02
+  season O-C (MJD, cycles, err, N): [(58346, np.float64(0.006), np.float64(0.01), 125), (58712, np.float64(0.008), np.float64(0.007), 178), (59110, np.float64(-0.008), np.float64(0.005), 333), (59398, np.float64(0.004), np.float64(0.006), 325), (59772, np.float64(-0.006), np.float64(0.007), 276), (60161, np.float64(-0.006), np.float64(0.007), 275), (60496, np.float64(0.006), np.float64(0.006), 238)]
+  O-C quadratic term = 9.60e-09 +- 6.00e-09 cyc/d^2 -> Pdot = -1.24e-09 +- 7.78e-10 d/d
+  Gaia columns found: ['TimeG', 'FG', 'e_FG', 'Gmag', 'TimeBP', 'FBP', 'e_FBP', 'BPmag', 'TimeRP', 'FRP', 'e_FRP', 'RPmag'] rows 5
+  Gaia G epochs: 5 (MJD 56913-57035)
+  PS1 detections: 84 (MJD 55240-56917); per filter (array([1, 2, 3, 4, 5]), array([11, 16, 25, 16, 16]))
+  Gaia G: phase offset vs ZTF ephemeris = +0.005 +- 0.034 cyc, amp scale vs ZTF g = 0.64, dchi2(signal vs const)=66.9 (red.chi2 1.0); mean MJD 56976
+  PS1 all bands: phase offset = +0.008 +- 0.011 cyc, amp scale = 0.88, dchi2(signal)=252.5 (red.chi2 3.0); mean MJD 56084
+  O-C slope incl. Gaia+PS1 = -2.14e-06 +- 3.35e-06 c/d  -> refined f = 3.9292932 +- 0.0000033
+  SDSS 39395 He06: phase(ZTF-only)=0.684+-0.021  phase(refined)=0.696+-0.019  pred dm_g=+0.070  f_H=0.06+-0.03
+  SDSS 39396 He06: phase(ZTF-only)=0.732+-0.021  phase(refined)=0.744+-0.019  pred dm_g=+0.048  f_H=0.05+-0.03
+  SDSS 39397 He06: phase(ZTF-only)=0.784+-0.021  phase(refined)=0.796+-0.019  pred dm_g=+0.009  f_H=0.18+-0.03
+  SDSS 128732 H11: phase(ZTF-only)=0.873+-0.014  phase(refined)=0.881+-0.013  pred dm_g=-0.074  f_H=0.43+-0.02
+  SDSS 128733 H11: phase(ZTF-only)=0.918+-0.014  phase(refined)=0.926+-0.013  pred dm_g=-0.111  f_H=0.51+-0.02
+  SDSS 128734 H11: phase(ZTF-only)=0.962+-0.014  phase(refined)=0.971+-0.013  pred dm_g=-0.134  f_H=0.57+-0.02
+  SDSS 128791 He11: phase(ZTF-only)=0.582+-0.014  phase(refined)=0.591+-0.013  pred dm_g=+0.079  f_H=-0.01+-0.02
+  SDSS 128792 He11: phase(ZTF-only)=0.627+-0.014  phase(refined)=0.635+-0.013  pred dm_g=+0.080  f_H=-0.02+-0.02

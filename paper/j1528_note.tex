@@ -1,0 +1,352 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[a4paper,top=1.6cm,bottom=1.8cm,left=1.6cm,right=1.6cm,columnsep=0.55cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{9pt plus 2pt}{4pt}
+\titleformat{\paragraph}[runin]{\normalfont\bfseries}{}{}{}[.]
+\titlespacing*{\paragraph}{0pt}{4pt plus 1pt}{0.5em}
+\setlength{\bibsep}{1pt}
+\setlist{nosep,leftmargin=1.2em}
+\newcommand{\msun}{\mathrm{M}_\odot}
+\newcommand{\teff}{T_{\rm eff}}
+\newcommand{\jname}{J1528+2138}
+\hypersetup{pdftitle={SDSS J152808.20+213846.9: a candidate double-faced white dwarf},
+            pdfsubject={Research note}}
+
+\begin{document}
+\twocolumn[{%
+\begin{center}
+{\LARGE\bfseries SDSS J152808.20+213846.9: archival hydrogen/helium switching\\[2pt]
+in a candidate double-faced white dwarf with a 6.108\,h period\par}
+\vspace{7pt}
+{\large Shpetim Veseli\par}
+\vspace{2pt}
+{\small Research note, December 2026\quad$\cdot$\quad
+Status: \emph{unconfirmed candidate} \par}
+\vspace{9pt}
+\begin{minipage}{0.92\textwidth}
+\small\noindent\textbf{Abstract.}
+We report archival evidence that the hot white dwarf SDSS J152808.20+213846.9 (Gaia DR3 1214396952063253632;
+$G=18.58$) is a candidate double-faced (H/He-inhomogeneous, rotating) white dwarf. In SDSS spectra taken
+through the same BOSS fibre on consecutive nights, two-component model-atmosphere fits give a visible
+hydrogen-atmosphere fraction $f=0.497\pm0.010$ on 2011 March~29 and $f=-0.015\pm0.012$ on the next night,
+0.94\,d later ($\Delta f=0.472\pm0.014$, $32.6\sigma$). Every Balmer line strengthens and every He\,\textsc{i}
+line weakens. ZTF, Gaia DR3 and Pan-STARRS photometry give a period of 6.107962\,h that is coherent over
+2010--2025, and on this ephemeris $f$ rises toward maximum light in two epochs five years apart. Flux
+calibration, sky and moonlight, Zeeman splitting ($B<0.2$--$0.75$\,MG), eclipses and reflection are excluded
+quantitatively. With $\teff\approx30$\,kK and $M\approx0.5\,\msun$ it would be a low-mass, apparently
+non-magnetic member of the class. The photometric period was already catalogued; the H/He switching was not.
+Only three spectroscopic visits exist, and the pre-registered chance-alignment probability is $p=0.147$, so
+phase-locking is not established: one night of time-resolved spectroscopy is needed.
+\end{minipage}
+\end{center}
+\vspace{10pt}}]
+
+\section{Introduction and archival discovery}
+
+Double-faced white dwarfs show hydrogen on part of their surface and helium elsewhere, so their spectra
+change with rotation. The prototype is Janus \citep{caiazzo23}; \citet{moss24} added J0910+2105, and
+\citet{moss25} list seven members (J0847+4842, LB\,8915, J0910+2105, Janus, GD\,323, Feige\,7 and
+GALEX J0718+3731). \citet{munday26} report three more from multi-epoch DESI DR1 spectra. Most known members
+are massive and/or magnetic, and the mechanism is debated: magnetic inhibition of convection
+\citep{moss25,ginzburg25}, a thin hydrogen layer \citep[as proposed for Janus by][]{bedard25} and a merger
+origin for the massive members \citep{moss25} have all been discussed.
+
+\paragraph{How \jname\ was found}
+The object was flagged blindly by a pre-registered search of individual SDSS exposures for extreme H/He
+spectral changes. The search measured pseudo-equivalent-width indices of the Balmer and He\,\textsc{i} lines in
+144,346 exposures (30,402 spectra), grouped them into 14,807 objects with at least two clean exposures
+(384,757 exposure pairs), and applied robust $z$-scores, a \v{S}id\'ak correction per object, a
+Benjamini--Hochberg correction across objects, a fixed physical filter and a state-consistency rule. Two
+objects passed every cut; \jname\ was the new one (best pair $z_{\rm H}=-8.72$, $z_{\rm He}=+3.7$;
+BH $q=5.7\times10^{-14}$). The other, J0830+3638, is being investigated separately. The search and all
+analyses in this note were carried out by an autonomous research pipeline built on a large language model
+(Claude, run through Claude Code). The pipeline registers hypotheses and falsification criteria before testing
+them and cannot promote a candidate past checks enforced in its code. For this note every number was
+re-derived with fresh scripts (Sect.~\ref{sec:data}).
+
+\paragraph{Prior knowledge}
+Catalogues classify the star as DB, DBA \citep{kepler19} or DBH: \citep{kleinman13}, with
+$\teff=25$--36\,kK and $\log g=7.65$--8.0 (e.g.\ \citealt{koester15,genest19,gf21,vincent24}). Its photometric
+period is already catalogued (Gaia DR3 short-timescale variability and VSX, $P=0.254501$\,d; also flagged as a
+ZTF variable by \citealt{ofek20}). We found no publication that reports spectroscopic variability, H/He
+switching or a double-faced nature: we searched ADS full text and arXiv under every designation and the Gaia
+source ID, and ran a VizieR cone search over all catalogues (289 tables). The SIMBAD bibliography could
+not be retrieved at the time and was reconstructed from VizieR. \jname\ is not among the members listed by
+\citet{moss25} or \citet{munday26}, and it has no DESI DR1 spectrum. \emph{What is new is the spectroscopic
+switching and its phasing, not the period.} The discordant historical types (DB, DBA, DBH:) are what one
+would expect from spectra taken at different rotation phases.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_spectra.pdf}
+\caption{Weighted mean SDSS BOSS spectra from the same plugging and fibre on 2011 March 29 (H-rich state,
+blue) and 30 (He-rich state, orange; offset by $-0.35$), each divided by its fitted calibration polynomial
+and a smooth DB-model continuum, resampled to 1.5\,\AA\ and lightly smoothed (2-pixel boxcar). Black: the
+best composite model $f\,F_{\rm DA}+(1-f)\,F_{\rm DB}$ with common $\teff=32{,}500$\,K and $\log g=7.80$
+(public grids of P.-E.~Tremblay; Sect.~\ref{sec:spec}). Grey lines mark the labelled
+transitions. Left: blue camera; right: red camera (H$\alpha$ and He\,\textsc{i}\,6678).}
+\label{fig:spectra}
+\end{figure*}
+
+\section{Spectroscopic analysis and modelling}\label{sec:spec}
+
+\paragraph{Data}
+Two SDSS DR17 spectra exist: a legacy spectrum (plate-MJD-fibre 2161-53878-0003; three exposures on
+2006 May~23) and a BOSS spectrum (3949-55650-0316; three exposures on 2011 March~29 and two on March~30,
+with the same plugging and fibre). We extracted flux, inverse variance, mask, sky, calibration vector and
+resolution for each exposure and camera from the DR17 full spectrum files.
+
+\paragraph{Physical model}
+Each exposure is fitted with
+\begin{equation*}
+F(\lambda)=P(\lambda)\,\bigl[\,f\,F_{\rm H}(\teff,g)+(1-f)\,F_{\rm He}(\teff,g)\,\bigr],
+\end{equation*}
+using the public $\langle$3D$\rangle$ pure-H DA grid and the 1D LTE He-rich grid ($\log{\rm H/He}=-2,-5,-8$
+and pure He) of P.-E.~Tremblay (Sect.~\ref{sec:data}). Fluxes are combined on a physical surface-brightness scale,
+convolved to each camera's resolution and shifted by a radial velocity. $P$ is a Legendre polynomial (order 5
+per camera), solved linearly, that absorbs flux-calibration errors. $\teff$ and $\log g$ are common to all
+exposures, while $f$ and the velocity are free for each one. The fit uses 23,477 pixels (3800--7550\,\AA)
+and excludes sky lines, Na\,D and telluric bands. The best common solution is $\teff=32{,}500$\,K, $\log
+g=7.80$ ($\chi^2=23175$ for 23,477 pixels; $\chi^2_\nu=0.88$--1.16 per exposure).
+
+\paragraph{Result}
+Table~\ref{tab:exposures} lists $f$ for all eight exposures. The visit means are $0.10\pm0.02$ (2006),
+$0.497\pm0.010$ (2011 March~29) and $-0.015\pm0.012$ (March~30), so $\Delta f=0.472\pm0.014$ ($32.6\sigma$)
+between states. The result is robust: changing the polynomial order (3 or 8) or the He-component composition
+gives $\Delta f=0.471$--0.475, and fixing $\teff$ and $\log g$ at the Gaia-based H or He solutions of
+\citet{gf21} gives 0.382 and 0.429 ($31.6\sigma$ and $32.4\sigma$). A pure-He model is rejected for each
+H-state exposure ($\Delta\chi^2=794$, 817 and 1277), and a pure-H model is rejected for every He-state
+exposure ($\Delta\chi^2=682$--2548). The change is not a simple step: within the 2011 H-state visit $f$
+rises from 0.43 to 0.57 in 34\,min ($\chi^2=32$ for 2 degrees of freedom), and the last 2006 exposure has
+$f=0.18\pm0.03$. Both trends follow the rotation phase (Sect.~\ref{sec:phot} and Fig.~\ref{fig:phase}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_phase.pdf}
+\caption{Top: ZTF $g$ and $r$ light curves (2018--2025; 40 phase bins with the two-harmonic model) and Gaia DR3
+$G$ epochs (median-subtracted; one epoch with $\sigma_G=0.33$\,mag is omitted for clarity), folded on the final
+ephemeris. Bottom: the visible H fraction $f$ of the eight SDSS exposures (Table~\ref{tab:exposures}). Grey
+bands mark phases with no spectra. The phase range 0.25--1.25 is shown, so maximum light is at 1.0.}
+\label{fig:phase}
+\end{figure}
+
+\paragraph{Homogeneous atmosphere rejected}
+A single DBA atmosphere with $\log{\rm H/He}$ free for each exposure (best common $\teff=35{,}000$\,K,
+$\log g=7.7$) is worse by $\Delta\chi^2=+1621$ for the same number of free parameters. Its H-state
+exposures sit at the grid edge ($\log{\rm H/He}=-2$) and are still worse by $\Delta\chi^2=397$, 448 and
+732, whereas the He-state exposures need $\log{\rm H/He}\le-8$. The H-state spectrum therefore needs H- and
+He-dominated regions at the same time. No public grid covers H-dominated mixed or stratified
+thin-layer atmospheres, so a stratified thin-H-layer model like the one proposed for
+Janus \citep{bedard25} could not be tested.
+
+\paragraph{Individual lines}
+Gaussian-profile fits to each line in each exposure (Fig.~\ref{fig:lines}) show that all nine He\,\textsc{i}
+lines are weaker in the H-rich state, eight of them at $\ge3.5\sigma$ (He\,\textsc{i}\,4922: $-7.6\sigma$).
+All four Balmer lines are stronger, by 7--$11\sigma$. The 2006 (legacy spectrograph) and 2011 He-state
+equivalent widths agree line by line.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_lines.pdf}
+\caption{Equivalent-width change between the H-rich state (2011 March 29) and the He-rich states (2006
+and 2011 March 30), from Gaussian-profile fits to each exposure. Labels give the significance of each
+change. He\,\textsc{i} (orange diamonds) weakens and the Balmer lines (blue circles) strengthen.}
+\label{fig:lines}
+\end{figure}
+
+\paragraph{Instrumental and astrophysical alternatives}
+\emph{Flux calibration:} the per-exposure SDSS calibration vectors differ by $\le0.4\%$ on Balmer-line scales,
+while the line depths change by 15--20\%. $\Delta f$ does not depend on the polynomial order, and
+continuum colour ratios show no state-dependent pattern. \emph{Sky and moonlight:} a 5\% sky-subtraction error
+could fake at most $\sim0.05$\,\AA\ of H$\beta$ equivalent width, against an observed change of 6.8\,\AA. The
+moon was 15--22\% illuminated and below the horizon on two of the three nights, and Ca\,K, the G band and Mg\,b
+are absent. \emph{Magnetism:} Zeeman-triplet fits limit the mean surface field to $B<0.75$\,MG (Balmer
+lines, H-rich state) and $B<0.2$\,MG (He\,\textsc{i}, He-rich state; both $3\sigma$). Zeeman splitting
+roughly conserves equivalent width and cannot strengthen He\,\textsc{i} as the Balmer lines weaken, and the
+DBH: classification is not supported. \emph{Binarity:} radial velocities measured separately from the H and He
+components (precision 14--38\,km\,s$^{-1}$ per exposure) show no significant offsets between the H and He lines
+or between states ($2.2$--$2.3\sigma$), but cannot exclude a low-mass companion. No orbit, however, changes
+line strengths. In an unresolved DA+DB pair, making the DA vanish would need an eclipse of $\ge0.75$\,mag,
+while the light curve is smooth with 0.22\,mag peak to peak. \emph{Contamination:} Gaia DR3 gives RUWE$=1.035$,
+and there is no Gaia, Pan-STARRS or SDSS source within 7$''$. The GALEX--Pan-STARRS spectral energy distribution is fitted by a single DB
+model with no $z/y$ excess, which excludes companions earlier than about M7 at $d\approx540$\,pc. A faint
+CatWISE/unWISE W1 source 1.9$''$ to the north is most likely a background object and cannot produce line
+changes of this size.
+
+\begin{table*}[t]
+\centering
+\caption{The eight SDSS exposures. $\phi$: rotation phase from $g$-band maximum on the final ephemeris
+(Sect.~\ref{sec:phot}; uncertainty $\pm0.013$ for 2006 and $\pm0.009$ for 2011). $f$: visible
+H-atmosphere fraction from the composite fit. $\Delta\chi^2_{f=0}$ and $\Delta\chi^2_{f=1}$: increase in
+$\chi^2$ when the exposure is forced to a pure-He or a pure-H atmosphere.}
+\label{tab:exposures}
+\small
+\begin{tabular}{lllcccrr}
+\toprule
+Spectrum (plate-MJD-fibre) & Exposure & Date (UT) & HJD$-2450000$ & $\phi$ & $f$ & $\Delta\chi^2_{f=0}$ & $\Delta\chi^2_{f=1}$\\
+\midrule
+2161-53878-0003 (legacy) & 39395  & 2006-05-23 & 3878.8584 & 0.670 & $0.055\pm0.031$  & 3.9    & 739.8\\
+                         & 39396  & 2006-05-23 & 3878.8706 & 0.718 & $0.054\pm0.031$  & 3.6    & 714.8\\
+                         & 39397  & 2006-05-23 & 3878.8840 & 0.771 & $0.181\pm0.028$  & 50.9   & 682.1\\
+3949-55650-0316 (BOSS)   & 128732 & 2011-03-29 & 5649.9621 & 0.863 & $0.429\pm0.017$  & 794.1  & 913.6\\
+                         & 128733 & 2011-03-29 & 5649.9734 & 0.908 & $0.508\pm0.020$  & 817.0  & 498.3\\
+                         & 128734 & 2011-03-29 & 5649.9848 & 0.953 & $0.568\pm0.018$  & 1277.3 & 483.2\\
+                         & 128791 & 2011-03-30 & 5650.9061 & 0.573 & $-0.005\pm0.019$ & 0.1    & 1731.0\\
+                         & 128792 & 2011-03-30 & 5650.9175 & 0.617 & $-0.022\pm0.016$ & 1.9    & 2547.5\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Photometry, ephemeris and phase alignment}\label{sec:phot}
+
+\paragraph{Period and ephemeris}
+ZTF light curves (642 $g$, 946 $r$ and 218 $i$ epochs, 2018--2025) give $f_{\rm rot}=3.9292954\pm0.0000037$
+cycles\,d$^{-1}$, with yearly and sidereal-day aliases rejected ($\Delta\chi^2>1500$). The light curve is
+non-sinusoidal, with semi-amplitudes of 0.108, 0.090 and 0.056\,mag in $g$, $r$ and $i$. Prewhitened residuals
+show no second period, seasonal $O-C$ values are flat within $\pm0.008$ cycles, and $\dot
+P=(-1.2\pm0.8)\times10^{-9}$. Gaia DR3 epoch photometry (46 $G$ epochs, 2014--2017) and Pan-STARRS DR2
+detections (84, 2010--2014) phase up to within $+0.0125\pm0.0084$ and $+0.007\pm0.012$ cycles. The combined
+ephemeris is
+\begin{equation*}
+{\rm HJD}(g\ {\rm max}) = 2459500.55775(73) + 0.25449841(15)\,E,
+\end{equation*}
+i.e.\ $P=6.107962$\,h ($\chi^2=1.1$ for 2 degrees of freedom). At the SDSS epochs the phase uncertainty is
+$\pm0.009$ (2011) and $\pm0.013$ (2006) cycles, and the cycle count is secure because the Pan-STARRS data
+bracket 2011.
+
+\paragraph{Colours}
+The amplitude ratios $r/g=0.83$ and $i/g=0.52$ agree with a composition modulation
+$f\,F_{\rm DA}+(1-f)\,F_{\rm DB}$ at 27--32.5\,kK (0.75--0.87 and 0.49--0.75). A temperature spot fits $i/g$
+less well (0.77--0.83). An irradiated companion (reflection) would give 2.9--3.0 and 4.8--5.1 and is
+excluded.
+
+\paragraph{Phase alignment, and its limits}
+On this ephemeris $f$ increases monotonically toward maximum light (Fig.~\ref{fig:phase}): the two He-state
+exposures of 2011 fall at $\phi=0.57$--0.62, the three 2006 exposures at 0.67--0.77 (with $f$ rising in the
+last one), and the three H-state exposures of 2011 at 0.86--0.95. The two epochs, five years apart, interleave
+consistently. The H-rich face coincides with maximum optical light, as expected because a hydrogen atmosphere
+is brighter in the optical than a helium atmosphere at the same $\teff$. The light-curve amplitude per unit
+$f$, $-0.37\pm0.03$\,mag, exceeds the composition-only prediction ($-0.12$ to $-0.23$\,mag), which may mean
+that the H-rich region is also hotter or that $f$ approaches 1 at maximum. \emph{This evidence is limited.}
+The three visits cover only $\phi=0.57$--0.95 (38\% of the cycle), with nothing at or after maximum. The
+pre-registered test (H-state visit inside the bright window, duty cycle $D=0.30$; both He-state visits outside)
+has a chance probability $p=D(1-D)^2=0.147$, which is not significant. A post-hoc Spearman correlation between
+$f$ and predicted brightness ($\rho=0.95$) has $p=0.011$ for independent random visit phases and $p=0.096$ for
+a single global phase shift; these simulations used phases from a preliminary ephemeris, within 0.03 cycles of
+the final one. Before the analysis we specified that the verdict must be \emph{inconclusive} if the phase
+coverage could not exclude chance alignment at $p<0.05$, so the archival data make the phase-locking
+plausible but do not establish it.
+
+\begin{table*}[t]
+\centering
+\caption{\jname\ compared with known double-faced white dwarfs \citep[values compiled from][]{moss25,munday26}.
+For \jname, the mass range follows from $\log g=7.65$--7.80, and the field limits are $3\sigma$.}
+\label{tab:class}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccccl@{}}
+\toprule
+Object & $\teff$ (K) & Mass ($\msun$) & Period & $B$ & Spectral change\\
+\midrule
+\textbf{\jname\ (this note)} & 27,000--33,000 & $\approx$0.47--0.55 & 6.108\,h & $<0.2$ (He\,\textsc{i}), $<0.75$ (Balmer)\,MG & DB $\leftrightarrow$ DAB; $f$ from 0 to $\ge0.57$\\
+J0847+4842 & $\sim$15,000 & 0.585 & 6.5 or 8.9\,h & not measured & DBA $\leftrightarrow$ DA\\
+LB\,8915 (J0856+1611) & 17,574 & 0.77 & 5.7\,h & 1.5\,MG & weak H varies\\
+J0910+2105 & 16,746 & 0.78 & 7.7/11.3\,h & 0.55\,MG & H varies\\
+Janus (ZTF J2033+3229) & $\sim$35,800 & $\sim$1.24 & 15\,min & -- & H and He vanish alternately\\
+GD\,323 & 26,926 & 0.78 & 3.5\,h & -- & DAB variations\\
+Feige\,7 & 18,381 & 1.08 & 2.18\,h & $\sim$35\,MG & magnetic\\
+GALEX J0718+3731 & 33,942 & 1.27 & 0.18\,h & $\sim$8\,MG & magnetic\\
+WDJ0222+2830 & -- & ($\log g\sim8.1$) & 3.1--4.1\,h & -- & He\,\textsc{i}\,4471 depth varies\\
+WDJ0917+0010 & $\teff$(H) $\sim$34,600 & -- & -- & -- & He\,\textsc{i}/H$\beta$ ratios vary\\
+WDJ2131+0255 (tentative) & $\sim$14,000 & -- & -- & -- & H appears in one epoch\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Physical implications and proposed follow-up}
+
+\paragraph{What is established, interpreted and open}
+\emph{(a) Established from archival data:} a $32.6\sigma$ change in the visible H-atmosphere fraction (from
+0.5 to 0.0) within 0.94\,d in the same BOSS fibre, reproduced by two spectrographs and both cameras, with all
+He\,\textsc{i} lines anti-correlated with the Balmer lines. A 6.108\,h photometric period, coherent over
+2010--2025 in ZTF, Gaia DR3 and Pan-STARRS, with colour ratios that match a composition modulation.
+Quantitative exclusion of flux calibration, sky and moonlight, Zeeman splitting above $B=0.2$--0.75\,MG,
+eclipses and reflection. \emph{(b) Favoured interpretation:} a rotating white dwarf with an H-rich region that
+contributes $\ge57\%$ of the visible flux near maximum light and a He-rich region that dominates for at least
+40\% of the rotation. \emph{(c) Open:} with only three spectroscopic visits, the link between spectral state
+and rotation phase has $p=0.147$ under the pre-registered test. The object therefore remains an
+\emph{unconfirmed candidate}.
+
+\paragraph{Why it would matter}
+If confirmed, \jname\ (Table~\ref{tab:class}) would be the lowest-mass ($\approx0.5\,\msun$) and one of the
+hottest ($\approx30$\,kK) double-faced white dwarfs. The known members are mostly massive and/or magnetic, and
+a merger origin has been suggested \citep{moss25}; \jname\ would show that the phenomenon also occurs in
+canonical-mass white dwarfs. Its temperature lies where thin hydrogen layers ($M_{\rm H}\sim10^{-16}$--$10^{-14}\,\msun$)
+are expected to be diluted by the emerging helium convection zone, so the star may be caught while convective
+dilution is incomplete across its surface. It is non-magnetic at the 0.2\,MG level. If spectropolarimetry also
+finds no kG-level field, magnetic inhibition of convection \citep{moss25,ginzburg25} would be disfavoured as a
+universal explanation; a detected weak field would instead extend the magnetic scenario to weak fields.
+
+\paragraph{Decisive test}
+One continuous spectroscopic sequence of at least 6.5\,h (one rotation plus overlap) settles the question.
+The requirements are 3700--7000\,\AA\ coverage, $R\ge1500$ ($R\sim2500$--4000 preferred, for velocities and
+Zeeman limits), S/N\,$\ge20$ per \AA\ at 4500\,\AA, and exposures of $\le900$\,s (300--600\,s preferred). On a
+4-m telescope (e.g.\ WHT/ISIS, $\sim$720\,s per exposure) this is one night; a full rotation fits in one night
+from La Palma, Kitt Peak or Maunakea between mid-April and early June 2027. A repeat cycle on a second night
+(14\,h in total) and simultaneous fast photometry are recommended, and the ephemeris is good to $\pm2$\,min in
+2027. Spectropolarimetry (VLT/FORS2 or WHT/ISIS, $\sim$6\,h in phase bins) would reach
+$\sigma(\langle B_z\rangle)\sim3$--5\,kG per hour. \emph{Pre-stated criteria:} the candidate is confirmed if
+$f$ is modulated at the photometric period with amplitude $>5\sigma$, peaks within $\pm0.05$ cycles of maximum
+light, repeats in a second cycle, and no radial-velocity orbit is seen. It is refuted if $f$ stays constant
+over a full cycle, if the spectral changes are uncorrelated with phase over two cycles, or if a binary orbit
+whose blended lines mimic the change is found.
+
+\section{Data and code availability}\label{sec:data}
+
+{\raggedright
+SDSS DR17: \texttt{spec-2161-53878-0003} (exposures 39395--39397) and \texttt{spec-3949-55650-0316}
+(exposures 128732--128734, 128791--128792), from \url{https://data.sdss.org/sas/dr17/}. Gaia DR3
+1214396952063253632 (epoch photometry via VizieR I/355/epphot); Pan-STARRS DR2 objID 133972320341596146
+(MAST); ZTF light curves from IRSA (object IDs 582114400001028, 582214400022425, 1627105100004483 and
+1627205100006440). Model grids: \url{https://warwick.ac.uk/fac/sci/physics/research/astro/people/tremblay/modelgrids/}
+(\texttt{grid\_3d\_new\_v4}, \texttt{he-grid\_v3}). Frozen copies of all input data, the analysis code, the
+outputs behind every number in this note and the pre-registered hypothesis are public at
+\url{https://github.com/ShpetimV/sdss-j1528-double-faced-wd}; \texttt{python code/run\_all.py} repeats the
+analysis and checks each quoted value.\par}
+
+\paragraph{Acknowledgements}
+This note uses data from SDSS, Gaia, ZTF, Pan-STARRS, GALEX and WISE, accessed through the SDSS Science Archive
+Server, IRSA, MAST and VizieR, and the public model-atmosphere grids of P.-E.~Tremblay. The archival analysis was
+performed by an autonomous AI research pipeline (Claude by Anthropic, via Claude Code); the author is
+responsible for the content and welcomes corrections.
+
+\small
+\begin{thebibliography}{99}
+\bibitem[{B\'edard} \& Tremblay(2025)]{bedard25} B\'edard \& Tremblay, 2025, MNRAS, 538, L69
+\bibitem[Caiazzo et al.(2023)]{caiazzo23} Caiazzo et al., 2023, Nature, 620, 61
+\bibitem[Genest-Beaulieu \& Bergeron(2019)]{genest19} Genest-Beaulieu \& Bergeron, 2019, ApJ, 882, 106
+\bibitem[Gentile Fusillo et al.(2021)]{gf21} Gentile Fusillo et al., 2021, MNRAS, 508, 3877
+\bibitem[Ginzburg(2025)]{ginzburg25} Ginzburg, 2025, MNRAS, 544, 1103
+\bibitem[Kepler et al.(2019)]{kepler19} Kepler et al., 2019, MNRAS, 486, 2169
+\bibitem[Kleinman et al.(2013)]{kleinman13} Kleinman et al., 2013, ApJS, 204, 5
+\bibitem[Koester \& Kepler(2015)]{koester15} Koester \& Kepler, 2015, A\&A, 583, A86
+\bibitem[Moss et al.(2024)]{moss24} Moss et al., 2024, MNRAS, 527, 10111
+\bibitem[Moss et al.(2025)]{moss25} Moss et al., 2025, ApJ, 983, 14
+\bibitem[Munday et al.(2026)]{munday26} Munday et al., 2026, MNRAS, 546, stag246 (arXiv:2602.04964)
+\bibitem[Ofek et al.(2020)]{ofek20} Ofek et al., 2020, ApJS, 249, 18
+\bibitem[Vincent et al.(2024)]{vincent24} Vincent et al., 2024, A\&A, 682, A5
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,13 @@
+Gaia DR3 G epochs: {'n': 46, 'mjd': [56912.50470300019, 57815.602857000194], 'offset': 0.020000000000000018, 'err': 0.005000000000000003, 'amp': 0.9260055165395663, 'dchi2': 820.9653769791337}
+Spearman(f, brightness) observed = 0.952; chance p: independent visit phases = 0.0107; global phase shift = 0.0960; simple window D(1-D)^2 = 0.147 (D=0.30)
+amplitude ratios [dm_g, r/g, i/g]: observed (semi-amps) [0.108 0.83  0.522]
+   comp_T27000_f0.6: dm_g=-0.076  r/g=0.75  i/g=0.49
+   comp_T27000_f1.0: dm_g=-0.124  r/g=0.75  i/g=0.50
+   tempspot_T27000_dT2000: dm_g=-0.110  r/g=0.85  i/g=0.77
+   reflection_T27000: dm_g=+nan  r/g=2.86  i/g=4.81
+   comp_T32500_f0.6: dm_g=-0.141  r/g=0.86  i/g=0.74
+   comp_T32500_f1.0: dm_g=-0.225  r/g=0.87  i/g=0.75
+   tempspot_T32500_dT2000: dm_g=-0.101  r/g=0.89  i/g=0.83
+   reflection_T32500: dm_g=+nan  r/g=2.96  i/g=5.09
+template dm_g vs f_H: slope = -0.369 mag per unit f (+-0.030 formal); composition-only model slope at T=32500: -0.225, at 27000: -0.124
+figures saved

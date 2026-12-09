@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the research note."
+title: "SDSS J152808.20+213846.9: archival hydrogen/helium switching in a candidate double-faced white dwarf with a 6.108 h period"
+type: report
+authors:
+  - family-names: Veseli
+    given-names: Shpetim
+date-released: 2026-12-09
+repository-code: "https://github.com/ShpetimV/sdss-j1528-double-faced-wd"
+keywords:
+  - white dwarfs
+  - double-faced white dwarfs
+  - spectroscopic variability
+  - SDSS
+  - ZTF
+  - Gaia
+license: MIT

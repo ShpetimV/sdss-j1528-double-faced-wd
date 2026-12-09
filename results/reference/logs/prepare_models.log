@@ -1,0 +1,26 @@
+DA 700_3D logg 7.0 y None Teffs 15000.0 - 40000.0 n 10 step [ 500. 3000. 5000.] 4piIntHnu/sT4=1.001
+DA 750_3D logg 7.5 y None Teffs 15000.0 - 40000.0 n 10 step [ 500. 3000. 5000.] 4piIntHnu/sT4=1.000
+DA 800_3D logg 8.0 y None Teffs 15000.0 - 40000.0 n 10 step [ 500. 3000. 5000.] 4piIntHnu/sT4=0.998
+DA 850_3D logg 8.5 y None Teffs 15000.0 - 40000.0 n 10 step [ 500. 3000. 5000.] 4piIntHnu/sT4=0.997
+DA 900_3D logg 9.0 y None Teffs 15000.0 - 40000.0 n 10 step [ 500. 3000. 5000.] 4piIntHnu/sT4=0.998
+HE 700_020_ML125 logg 7.0 y 20 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.004
+HE 700_050_ML125 logg 7.0 y 50 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 700_080_ML125 logg 7.0 y 80 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 700_300_ML125 logg 7.0 y 300 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=0.999
+HE 750_020_ML125 logg 7.5 y 20 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.004
+HE 750_050_ML125 logg 7.5 y 50 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 750_080_ML125 logg 7.5 y 80 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 750_300_ML125 logg 7.5 y 300 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=0.999
+HE 800_020_ML125 logg 8.0 y 20 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.004
+HE 800_050_ML125 logg 8.0 y 50 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 800_080_ML125 logg 8.0 y 80 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 800_300_ML125 logg 8.0 y 300 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=0.999
+HE 850_020_ML125 logg 8.5 y 20 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.003
+HE 850_050_ML125 logg 8.5 y 50 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 850_080_ML125 logg 8.5 y 80 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 850_300_ML125 logg 8.5 y 300 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=0.999
+HE 900_020_ML125 logg 9.0 y 20 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.002
+HE 900_050_ML125 logg 9.0 y 50 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 900_080_ML125 logg 9.0 y 80 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=1.005
+HE 900_300_ML125 logg 9.0 y 300 Teffs 15000.0 - 40000.0 n 26 step [1000.] 4piIntHnu/sT4=0.999
+saved 25 grids

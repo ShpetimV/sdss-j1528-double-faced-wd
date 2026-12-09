@@ -1,0 +1,9 @@
+* text=auto
+# keep archive data byte-identical (their SHA-256 values are listed in data/README.md)
+data/** -text
+results/reference/** -text
+*.fits binary
+*.npz binary
+*.npy binary
+*.pdf binary
+*.png binary
