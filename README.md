@@ -18,7 +18,8 @@ the data, the analysis code and the outputs behind every number in it.
 
 **(a) Measured from archival data**
 - **The switch.** Through the same SDSS BOSS fibre, a two-component model-atmosphere fit gives a visible hydrogen-atmosphere fraction
-  f = 0.497 ± 0.010 on 2011 March 29. On the next night, 0.94 d later, it gives f = −0.015 ± 0.012. That is Δf = 0.472 ± 0.014 (32.6σ).
+  f = 0.497 ± 0.010 on 2011 March 29 and f = −0.015 ± 0.012 on the next night, 0.94 d later (night-to-night jump 0.512 ± 0.016).
+  Against the combined He-rich visits (2006 May 23, f = 0.10 ± 0.02, and 2011 March 30), the shift is Δf = 0.472 ± 0.014 (32.6σ).
 - **Line by line.** All nine He I lines weaken in the H-rich state, eight of them at ≥ 3.5σ. All four Balmer lines strengthen, by 7–11σ. A homogeneous DBA atmosphere is worse by Δχ² = +1621.
 - **The period.** A 6.108 h period is coherent from 2010 to 2025 in ZTF, Gaia DR3 and Pan-STARRS. Its colour ratios (r/g = 0.83, i/g = 0.52) match a composition modulation.
 - **Alternatives excluded.** Flux calibration, sky and moonlight, Zeeman splitting, eclipses and reflection are each ruled out quantitatively.
